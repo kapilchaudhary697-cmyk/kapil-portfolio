@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kapil Chaudhary | Next‑Level Portfolio</title>
+  <meta name="description" content="Kapil Chaudhary – BCA graduate, MCA final semester student. Web Developer portfolio with projects, contact, and resume." />
+  <link rel="icon" href="profile.jpg" />
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root { --bg:#f0f4ff; --card:#ffffff; --text:#333; --primary:#4f46e5; }
+    body.dark { --bg:#0f172a; --card:#1e293b; --text:#e5e7eb; --primary:#818cf8; }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text);transition:.3s}
+    header{background:linear-gradient(135deg,var(--primary),#6366f1);color:#fff;padding:70px 20px;text-align:center;position:relative}
+    header img{width:140px;height:140px;border-radius:50%;border:4px solid #fff;object-fit:cover;margin-bottom:15px}
+    header h1{font-size:2.7rem}
+    header p{opacity:.95}
+    .btn{display:inline-block;margin:12px 6px;padding:10px 18px;background:#fff;color:var(--primary);border-radius:25px;text-decoration:none;font-weight:600}
+    .toggle{position:absolute;top:20px;right:20px;border:none;padding:8px 12px;border-radius:20px;cursor:pointer}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    section{background:var(--card);margin:26px 0;padding:30px;border-radius:16px;box-shadow:0 15px 30px rgba(0,0,0,.08)}
+    h2{color:var(--primary);margin-bottom:16px;border-left:5px solid var(--primary);padding-left:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .pill{background:rgba(79,70,229,.1);padding:10px;border-radius:999px;text-align:center;font-weight:500}
+
+    /* Skills bars */
+    .skill{margin:10px 0}
+    .bar{background:#e5e7eb;border-radius:10px;overflow:hidden}
+    .bar span{display:block;height:10px;background:var(--primary)}
+
+    /* Timeline */
+    .timeline{border-left:3px solid var(--primary);padding-left:16px}
+    .event{margin:14px 0}
+
+    /* WhatsApp button */
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 16px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,.2)}
+
+    form input,form textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #ccc}
+    form button{background:var(--primary);color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer}
+    footer{text-align:center;padding:18px;color:#888}
+    @media(max-width:600px){header h1{font-size:2rem}}
+  </style>
+</head>
+<body>
+
+<!-- Background Song -->
+<audio autoplay loop controls style="position:fixed;left:10px;bottom:10px;z-index:10">
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<header data-aos="fade-down">
+  <button class="toggle" onclick="toggleMode()">🌙</button>
+  <img src="profile.jpg" alt="Kapil Chaudhary">
+  <h1>Kapil Chaudhary</h1>
+  <p><strong>Full‑Stack Developer | MCA Final Semester</strong></p>
+  <p style="max-width:800px;margin:12px auto 0;font-size:1.05rem;line-height:1.7">
+    I build scalable, high‑performance web applications using modern technologies like React, Next.js, Node.js, and Cloud platforms.<br>
+    Passionate about clean architecture, real‑world problem solving, and turning ideas into production‑ready solutions.<br>
+    Actively seeking opportunities to grow as a software engineer and contribute to impactful products.
+  </p>
+  <a class="btn" href="resume.pdf" download>⬇ Download Resume</a>
+  <a class="btn" href="mailto:kapilchaudhary697@gmail.com">✉ Contact Me</a>
+</header>
+
+<div class="container">
+
+<section data-aos="fade-up">
+  <h2>About Me</h2>
+  <p>Main Kapil Chaudhary hoon. Maine <strong>BCA (2022)</strong> Galgotias University, Noida se <strong>82%</strong> ke saath complete kiya. Abhi <strong>MCA final semester</strong> Amity University se kar raha hoon. Mujhe clean, fast aur recruiter‑friendly websites banana pasand hai. Cricket mera favourite sport hai 🏏.</p>
+</section>
+
+<section data-aos="fade-right">
+  <h2>Skills</h2>
+
+  <h3>Frontend</h3>
+  <div class="grid">
+    <div class="pill">HTML</div>
+    <div class="pill">CSS</div>
+    <div class="pill">JavaScript</div>
+    <div class="pill">React JS</div>
+    <div class="pill">Redux</div>
+    <div class="pill">Next JS</div>
+    <div class="pill">Tailwind CSS</div>
+    <div class="pill">Bootstrap</div>
+    <div class="pill">Material UI</div>
+  </div>
+
+  <h3 style="margin-top:20px">Backend</h3>
+  <div class="grid">
+    <div class="pill">Node JS</div>
+    <div class="pill">Express JS</div>
+    <div class="pill">JavaScript</div>
+    <div class="pill">MongoDB</div>
+    <div class="pill">MySQL</div>
+    <div class="pill">PostgreSQL</div>
+  </div>
+
+  <h3 style="margin-top:20px">DevOps & Cloud</h3>
+  <div class="grid">
+    <div class="pill">AWS</div>
+    <div class="pill">Google Cloud</div>
+    <div class="pill">Docker</div>
+    <div class="pill">Kubernetes</div>
+  </div>
+
+  <h3 style="margin-top:20px">Android</h3>
+  <div class="grid">
+    <div class="pill">Kotlin</div>
+    <div class="pill">XML</div>
+    <div class="pill">Android Studio</div>
+  </div>
+
+  <h3 style="margin-top:20px">Machine Learning</h3>
+  <div class="grid">
+    <div class="pill">Python (Basic)</div>
+    <div class="pill">Google Colab</div>
+  </div>
+
+  <h3 style="margin-top:20px">Tools & Others</h3>
+  <div class="grid">
+    <div class="pill">VS Code</div>
+    <div class="pill">Postman</div>
+    <div class="pill">Git</div>
+    <div class="pill">GitHub</div>
+    <div class="pill">Git Bash</div>
+    <div class="pill">Netlify</div>
+    <div class="pill">Adobe XD</div>
+    <div class="pill">Figma</div>
+  </div>
+</section>
+
+<section data-aos="fade-left">
+  <h2>Education Timeline</h2>
+  <div class="timeline">
+    <div class="event"><strong>MCA (Final Semester)</strong> – Amity University</div>
+    <div class="event"><strong>BCA (2022)</strong> – Galgotias University, Noida – 82%</div>
+    <div class="event"><strong>12th (2017)</strong> – St. Fidelis School, Aligarh – 77% (CBSE)</div>
+    <div class="event"><strong>10th (2015)</strong> – Wisdom Public School – 87% (CBSE)</div>
+  </div>
+</section>
+
+<section data-aos="zoom-in">
+  <h2>Projects (Real‑World Experience)</h2>
+  <div class="grid">
+    <div class="pill">React Admin Dashboard – React JS, Redux, Tailwind CSS</div>
+    <div class="pill">E‑Commerce REST API – Node JS, Express, MongoDB</div>
+    <div class="pill">MCA Student Portal – Next JS, PostgreSQL</div>
+    <div class="pill">Android Attendance App – Kotlin, Firebase</div>
+  </div>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Professional Profiles</h2>
+  <p>
+    🔗 <a href="https://github.com/kapilchaudhary" target="_blank">GitHub – github.com/kapilchaudhary</a><br><br>
+    🔗 <a href="https://www.linkedin.com/in/kapilchaudhary" target="_blank">LinkedIn – linkedin.com/in/kapilchaudhary</a>
+  </p>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Live GitHub Projects</h2>
+  <div id="repos" class="grid"></div>
+  <p style="margin-top:10px;font-size:0.9rem">(Projects auto‑fetched from GitHub)</p>
+</section>
+
+<section data-aos="zoom-in">
+  <h2>One‑Page Interview Resume</h2>
+  <p><strong>Kapil Chaudhary</strong> | Full‑Stack Developer</p>
+  <p>BCA (82%) – Galgotias University | MCA Final – Amity University</p>
+  <p><strong>Skills:</strong> React, Next.js, Node, MongoDB, AWS, Docker, Kotlin</p>
+  <p><strong>Projects:</strong> React Dashboard, E‑commerce API, Student Portal</p>
+  <p><strong>Contact:</strong> kapilchaudhary697@gmail.com | 9520089124</p>
+  <p style="margin-top:10px">👉 Use browser Print → Save as PDF to download this 1‑page resume</p>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Family ❤️</h2>
+  <p>Meri dadi meri zindagi ki sabse badi taakat hain. Unka pyaar aur duaon ki wajah se hi main aaj yahan tak pahuncha hoon.</p>
+  <img src="dadi.jpg" alt="My Dadi" style="width:220px;border-radius:16px;margin-top:12px">
+</section>
+
+<section data-aos="zoom-in">
+  <h2>Contact</h2>
+  <p><strong>Email:</strong> kapilchaudhary697@gmail.com</p>
+  <p><strong>Mobile:</strong> 9520089124</p>
+  <p><strong>Location:</strong> Ram Ghat Road, Aligarh</p>
+  <form name="contact" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="contact">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/919520089124" target="_blank">💬 WhatsApp</a>
+
+<footer>© 2025 Kapil Chaudhary | Next‑Level Portfolio</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:900,once:true});
+function toggleMode(){document.body.classList.toggle('dark');}
+
+// Auto‑fetch GitHub repos
+fetch('https://api.github.com/users/kapilchaudhary/repos')
+  .then(res => res.json())
+  .then(data => {
+    const container = document.getElementById('repos');
+    data.slice(0,6).forEach(repo => {
+      const div = document.createElement('div');
+      div.className = 'pill';
+      div.innerHTML = `<a href="${repo.html_url}" target="_blank">${repo.name}</a>`;
+      container.appendChild(div);
+    });
+  });
+</script>
+</body>
+</html>
